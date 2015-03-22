@@ -30,7 +30,8 @@ Der Aufsatz gliedert sich wie folgt:
             - Kleine Zufälle erhalten das Leben
         - Zwei Zeiten
         - Evoluiert alles?
-[        - Emergenz und Subversion](https://github.com/drapoport/Wuppende/wiki/Emergenz-&-Subversion)    - Dissipative Strukturen, Selbstorganisation (Prigogine, Jantsch)
+        - [Emergenz und Subversion](https://github.com/drapoport/Wuppende/wiki/Emergenz-&-Subversion)    
+        - Dissipative Strukturen, Selbstorganisation (Prigogine, Jantsch)
     - Möglichkeitsrealismus, viele-Welten-Theorien (Everett, Lewis)
     - Algorithmischer Zufall, sich selbst berechnende Computer (Spinoza, Chaitin)
     - Leben als genuin schöpferischer Prozess (Schelling)
