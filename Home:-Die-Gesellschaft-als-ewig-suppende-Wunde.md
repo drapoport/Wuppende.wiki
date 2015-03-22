@@ -1,0 +1,46 @@
+Der Aufsatz gliedert sich wie folgt:
+
+- Einleitung
+    - Anlass
+    - Gesundheit ist ein Ideal.
+    - Die Gesellschaft, einem Patienten verglichen
+- Erstes Kapitel: Links sein.
+    - Kategorien der Händigkeit
+    - Hinschritt und Fortschritt (Anfang)
+    - Gemütsarchetypen
+    - Humanismus
+    - Gesetz von der scharteilenden Wirkung großer Ziele
+    - Systemkuren
+    - Hinschritt und Fortschritt: Die Fischparabel
+- Zweites Kapitel: Das Neue
+    - Zwei erste Nutzanwendungen
+    - Die philosophische Kategorie des Neuen
+    - Fortschritt und Subversion
+    - Die Fehler der Welt
+- Drittes Kapitel: Fortschritt und Bewusstsein
+    - Apologie
+    - Rang des Bewusstseins 1: Fortpflanzung und Stoffwechsel
+    - Rang des Bewusstseins 2: Adornos Abtritt.
+    - Rang des Bewusstseins 3a: Willensschwäche.
+    - Rang des Bewusstseins 3b: Emanzipation und Schuld
+- Fortschritt und Revolution
+    - Umschlag von Quantität in eine neue Qualität (Hegel, Engels)
+    - Evolution (Darwin, Peirce, Whitehead)
+        - Zwei eminente Folgerungen
+            - Kleine Zufälle erhalten das Leben
+        - Zwei Zeiten
+        - Evoluiert alles?
+        - Emergenz & Subversion
+    - Dissipative Strukturen, Selbstorganisation (Prigogine, Jantsch)
+    - Möglichkeitsrealismus, viele-Welten-Theorien (Everett, Lewis)
+    - Algorithmischer Zufall, sich selbst berechnende Computer (Spinoza, Chaitin)
+    - Leben als genuin schöpferischer Prozess (Schelling)
+    - Katastrophentheorien, (Re)kombination & (Re)volution
+- Fortschritt und Klassenkampf
+- Theorie und Fortschritt
+- An ihrem Humanismus sollt ihr sie erkennen
+- System und Symptom. Schluss.
+- ANHANG
+    - Adorno, mit anderen Worten...
+    - Die philosophische Kategorie des Neuen
+- DANK
